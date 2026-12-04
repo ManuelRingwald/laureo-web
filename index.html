@@ -1,50 +1,265 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-root="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Laureo – ausgezeichnete Bücher finden</title>
-<meta name="description" content="Laureo ist eine iOS-App, die zu ausgezeichneten Büchern führt: über Preise, Bestenlisten und Genres.">
-<link rel="icon" href="laureo-icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="laureo-icon.svg">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Ausgezeichnete Bücher finden: Preise, Bestenlisten und Genres an einem Ort.">
+<meta name="tdm-reservation" content="1">
+<link rel="canonical" href="https://manuelringwald.github.io/laureo-web/">
+<link rel="icon" href="assets/laureo-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/laureo-icon.svg">
+<link rel="preload" href="assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
-<div class="wrap">
-<header class="site"><a href="index.html"><img src="laureo-icon.svg" alt=""><span>Laureo</span></a></header>
+<header class="head">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/laureo-icon.svg" alt="" width="40" height="40"><span>Laureo</span></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+<a href="preise/">Preise</a><a href="bestenlisten/">Bestenlisten</a><a href="genres/">Genres</a>      <a href="index.html#app">App</a>
+    </nav>
+    <form class="search" action="suche/" method="get" role="search">
+      <label>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" autocomplete="off" aria-label="Buch, Autor:in oder Preis suchen" placeholder="Buch, Autor:in oder Preis">
+      </label>
+      <div class="search-results" hidden></div>
+    </form>
+    <a class="icon-btn search-link" href="suche/" aria-label="Suche"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+    <details class="menu">
+      <summary class="icon-btn" aria-label="Menü"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav aria-label="Menü">
+<a href="preise/">Preise</a><a href="bestenlisten/">Bestenlisten</a><a href="genres/">Genres</a>        <a href="index.html#app">App</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+  <h1>Ausgezeichnete Bücher finden</h1>
+  <p class="lead">Welche Bücher haben Preise gewonnen, stehen auf Bestenlisten oder wurden von Leser:innen gewählt? Laureo sammelt das an einem Ort – zum Recherchieren und Stöbern, ohne Konto und ohne Tracking.</p>
+</section>
 
-<main>
-<span class="badge">App für iPhone · in Entwicklung</span>
-<h1>Ausgezeichnete Bücher finden</h1>
-<p class="lead">Laureo zeigt, welche Bücher Preise gewonnen haben, auf Bestenlisten stehen oder von Leser:innen gewählt wurden. Zum Recherchieren, Stöbern und Merken.</p>
-
-<div class="pillars">
-  <div><strong>Preise</strong><span>Jurypreise und Leserwahlen, mit allen Jahrgängen</span></div>
-  <div><strong>Bestenlisten</strong><span>Was Kritiker:innen gerade empfehlen</span></div>
-  <div><strong>Genres</strong><span>Von Krimi bis Lyrik, über alle Preise hinweg</span></div>
+<div class="sec-head"><h2>Drei Wege hinein</h2></div>
+<div class="ways">
+  <a class="card way" href="preise/">
+    <span class="way-icon tone-gold" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg></span>
+    <span class="way-title">Preise</span>
+    <span class="way-text">Jurypreise und Leserwahlen mit allen Jahrgängen, Gewinnern und Nominierten.</span>
+    <span class="way-more">94 Preise ›</span>
+  </a>
+  <a class="card way" href="bestenlisten/">
+    <span class="way-icon tone-blue" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
+    <span class="way-title">Bestenlisten</span>
+    <span class="way-text">Was Kritiker:innen und Fachjurys empfehlen, Ausgabe für Ausgabe.</span>
+    <span class="way-more">7 Bestenlisten ›</span>
+  </a>
+  <a class="card way" href="genres/">
+    <span class="way-icon tone-green" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg></span>
+    <span class="way-title">Genres</span>
+    <span class="way-text">Von Krimi bis Fantasy, über alle Preise und Listen hinweg.</span>
+    <span class="way-more">14 Genres ›</span>
+  </a>
 </div>
 
-<p>Laureo ist unabhängig. Welche Bücher die App zeigt und in welcher Reihenfolge, ergibt sich nur aus Preisen, Nominierungen und Bestenlisten. Die App kommt ohne Konto und ohne Tracking aus.</p>
-
-<h2 id="kontakt">Kontakt und Hilfe</h2>
-<div class="card">
-<p>Fragen, Fehler in den Daten oder Wünsche? Schreib uns:</p>
-<p><strong>E-Mail:</strong> <a href="mailto:laureo.app@icloud.com">laureo.app@icloud.com</a></p>
-<p class="stand">Wir antworten in der Regel innerhalb weniger Tage.</p>
+<div class="sec-head"><h2>Zuletzt ausgezeichnet</h2><a href="preise/">Alle Preise ›</a></div>
+<div class="tiles">
+  <a class="card tile" href="buch/the-end-of-everything/">
+    <span class="badge badge-win">Gewinner</span>
+    <span class="tile-label">Booker Prize · 2026</span>
+    <span class="tile-title">The End of Everything</span>
+    <span class="tile-sub">M. John Harrison</span>
+  </a>
+  <a class="card tile" href="buch/paradiso-17/">
+    <span class="badge badge-win">Gewinner</span>
+    <span class="tile-label">National Book Award – Fiction · 2026</span>
+    <span class="tile-title">Paradiso 17</span>
+    <span class="tile-sub">Hannah Lillith Assadi</span>
+  </a>
+  <a class="card tile" href="buch/luecken/">
+    <span class="badge badge-win">Gewinner</span>
+    <span class="tile-label">Deutscher Buchpreis · 2026</span>
+    <span class="tile-title">Die Lücken</span>
+    <span class="tile-sub">Shida Bazyar</span>
+  </a>
+  <a class="card tile" href="buch/trex/">
+    <span class="badge badge-win">Gewinner</span>
+    <span class="tile-label">Deutscher Jugendliteraturpreis · 2026 · +4 weitere</span>
+    <span class="tile-title">Hier kommt ein T-Rex vor</span>
+    <span class="tile-sub">Julie Douine</span>
+  </a>
+  <a class="card tile" href="buch/ruckkehr-nach-lemberg-uber-die-ursprunge/">
+    <span class="badge badge-win">Preisträger:in</span>
+    <span class="tile-label">Friedenspreis des Deutschen Buchhandels · 2026</span>
+    <span class="tile-title">Rückkehr nach Lemberg. Über die Ursprünge von Genozid und Verbrechen gegen die Menschlichkeit</span>
+    <span class="tile-sub">Philippe Sands</span>
+  </a>
+  <a class="card tile" href="buch/die-riesinnen/">
+    <span class="badge badge-win">Gewinner</span>
+    <span class="tile-label">Lieblingsbuch der Unabhängigen · 2026</span>
+    <span class="tile-title">Die Riesinnen</span>
+    <span class="tile-sub">Hannah Häffner</span>
+  </a>
+  <a class="card tile" href="buch/rot/">
+    <span class="badge badge-win">Preisträger:in</span>
+    <span class="tile-label">Nobelpreis für Literatur · 2026</span>
+    <span class="tile-title">Rot. Zwei Romane in Versen</span>
+    <span class="tile-sub">Anne Carson</span>
+  </a>
+  <a class="card tile" href="buch/alexander-god-king-man/">
+    <span class="badge badge-win">Gewinner</span>
+    <span class="tile-label">Baillie Gifford Prize · 2026</span>
+    <span class="tile-title">Alexander: God, King, Man</span>
+    <span class="tile-sub">Edmund Richardson</span>
+  </a>
 </div>
 
-<h3>Häufige Fragen</h3>
-<p><strong>Kostet Laureo etwas?</strong> Nein. Die App ist kostenlos.</p>
-<p><strong>Brauche ich ein Konto?</strong> Nein. Merkliste und alles, dem du folgst, bleiben auf deinem iPhone.</p>
-<p><strong>Ein Preis oder ein Buch fehlt oder ist falsch?</strong> Schreib uns mit dem Namen des Preises oder dem Titel des Buchs. Wir prüfen es an der offiziellen Quelle und korrigieren es.</p>
+<div class="sec-head"><h2>Die wichtigsten Preise und Listen</h2></div>
+<div class="card rows">
+  <a class="row" href="preise/alma/">
+    <span class="row-text"><span class="row-title">Astrid Lindgren Memorial Award</span><span class="row-sub">Lebenswerk Kinder- und Jugendliteratur · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/booker/">
+    <span class="row-text"><span class="row-title">Booker Prize</span><span class="row-sub">Englischsprachiger Roman · seit 1969 · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/britishbook/">
+    <span class="row-text"><span class="row-title">British Book Awards</span><span class="row-sub">Branchenpreis mit Genre-Kategorien · UK · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/delia/">
+    <span class="row-text"><span class="row-title">DELIA Literaturpreis</span><span class="row-sub">Liebesroman, auch „Junge Liebe“ · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="bestenlisten/lesekompass/">
+    <span class="row-text"><span class="row-title">Der Lesekompass</span><span class="row-sub">30 Empfehlungen in drei Altersgruppen · Jahrgänge 2020–2024</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/bp/">
+    <span class="row-text"><span class="row-title">Deutscher Buchpreis</span><span class="row-sub">Roman des Jahres · seit 2005 · Jahrgänge 2012–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/dj/">
+    <span class="row-text"><span class="row-title">Deutscher Jugendliteraturpreis</span><span class="row-sub">Kinder- und Jugendbuch · seit 1956 · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/kinderbuchpreis/">
+    <span class="row-text"><span class="row-title">Deutscher Kinderbuchpreis</span><span class="row-sub">Kinderbuch 6–10 · Kinderjury · Jahrgänge 2021–2025</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/dkp/">
+    <span class="row-text"><span class="row-title">Deutscher Krimi Preis</span><span class="row-sub">Kriminalliteratur · seit 1985 · Jahrgänge 2019–2025</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/dsbp/">
+    <span class="row-text"><span class="row-title">Deutscher Sachbuchpreis</span><span class="row-sub">Sachbuch des Jahres · seit 2021 · Jahrgänge 2021–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/fp/">
+    <span class="row-text"><span class="row-title">Friedenspreis des Deutschen Buchhandels</span><span class="row-sub">Person für Werk und Haltung · seit 1950 · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/gb/">
+    <span class="row-text"><span class="row-title">Georg-Büchner-Preis</span><span class="row-sub">Gesamtwerk · seit 1923 · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/glasnyckeln/">
+    <span class="row-text"><span class="row-title">Glasnyckeln (Glass Key)</span><span class="row-sub">Skandinavischer Krimi · Jahrgänge 2019–2025</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/goodreads/">
+    <span class="row-text"><span class="row-title">Goodreads Choice Awards</span><span class="row-sub">Leserwahl in 15–20 Genres · Jahrgänge 2019–2025</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/hugo/">
+    <span class="row-text"><span class="row-title">Hugo Award</span><span class="row-sub">Science-Fiction &amp; Fantasy · seit 1953 · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/intbooker/">
+    <span class="row-text"><span class="row-title">International Booker Prize</span><span class="row-sub">Ins Englische übersetzter Roman · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="bestenlisten/krimibest/">
+    <span class="row-text"><span class="row-title">Krimibestenliste</span><span class="row-sub">Monatlich 10 Krimis · Deutschlandfunk Kultur · Jahrgänge 2025–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/lieblingsbuch/">
+    <span class="row-text"><span class="row-title">Lieblingsbuch der Unabhängigen</span><span class="row-sub">Wahl unabhängiger Buchhandlungen · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/lovelybooks/">
+    <span class="row-text"><span class="row-title">LovelyBooks Community Award</span><span class="row-sub">Leserwahl in vielen Genres · Jahrgänge 2019–2025</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/nba/">
+    <span class="row-text"><span class="row-title">National Book Award – Fiction</span><span class="row-sub">US-Roman · seit 1950 · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/nb/">
+    <span class="row-text"><span class="row-title">Nobelpreis für Literatur</span><span class="row-sub">Gesamtwerk · seit 1901 · Jahrgänge 2018–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/lbm/">
+    <span class="row-text"><span class="row-title">Preis der Leipziger Buchmesse – Belletristik</span><span class="row-sub">Belletristik · seit 2005 · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/lbmsach/">
+    <span class="row-text"><span class="row-title">Preis der Leipziger Buchmesse – Sachbuch</span><span class="row-sub">Sachbuch und Essay · seit 2005 · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/pulitzer/">
+    <span class="row-text"><span class="row-title">Pulitzer-Preis für Belletristik</span><span class="row-sub">US-amerikanischer Roman · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="bestenlisten/swr/">
+    <span class="row-text"><span class="row-title">SWR Bestenliste</span><span class="row-sub">Monatlich 10 Titel · Kritikerjury · Jahrgänge 2025–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/tiktok/">
+    <span class="row-text"><span class="row-title">TikTok Book Awards (DACH)</span><span class="row-sub">BookTok, Romance, Young Adult · Jahrgänge 2023–2025</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+  <a class="row" href="preise/womens/">
+    <span class="row-text"><span class="row-title">Women&#39;s Prize</span><span class="row-sub">Roman und Sachbuch von Autorinnen · UK · Jahrgänge 2019–2026</span></span>
+    <span class="chev" aria-hidden="true">›</span>
+  </a>
+</div>
+
+<section id="app" class="app">
+  <img src="assets/laureo-icon.svg" alt="" width="96" height="96">
+  <div>
+    <h2>Laureo für iPhone</h2>
+    <p>Merkliste, „Buch finden“ in drei Fragen und Termine zu den Preisen, denen du folgst. Die App ist in Entwicklung und kommt 2027 in den App Store.</p>
+  </div>
+</section>
+
+<section id="kontakt" class="contact">
+  <h2>Kontakt und Hilfe</h2>
+  <div class="card pad">
+    <p>Fragen, Fehler in den Daten oder Wünsche? Schreib uns:</p>
+    <p><strong>E-Mail:</strong> <a href="mailto:laureo.app@icloud.com">laureo.app@icloud.com</a></p>
+    <p class="muted">Wir antworten in der Regel innerhalb weniger Tage.</p>
+  </div>
+  <h3>Häufige Fragen</h3>
+  <p><strong>Kostet Laureo etwas?</strong> Nein. Die App ist kostenlos.</p>
+  <p><strong>Brauche ich ein Konto?</strong> Nein. Merkliste und alles, dem du folgst, bleiben auf deinem iPhone.</p>
+  <p><strong>Ein Preis oder ein Buch fehlt oder ist falsch?</strong> Schreib uns mit dem Namen des Preises oder dem Titel des Buchs. Wir prüfen es an der offiziellen Quelle und korrigieren es.</p>
+</section>
 </main>
-
-<footer class="site">
-<span>© 2026 Laureo</span>
-<a href="impressum.html">Impressum</a>
-<a href="datenschutz.html">Datenschutz</a>
-<a href="index.html#kontakt">Kontakt</a>
+<footer class="foot">
+  <div class="wrap">
+    <p class="rights">Zusammenstellung und Kurzbeschreibungen © Laureo. Übernahme, auch in Teilen, nur mit Erlaubnis. Einzelne Fakten wie Preisträger und Jahre sind frei. Nutzung für Text- und Data-Mining vorbehalten.</p>
+    <div class="foot-links">
+      <span>© 2026 Laureo · unabhängig, ohne Tracking</span>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="index.html#kontakt">Kontakt</a>
+      <span>Datenstand 04.12.2026</span>
+    </div>
+  </div>
 </footer>
-</div>
 </body>
 </html>

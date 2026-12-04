@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suche – Laureo</title>
+<meta name="description" content="Ausgezeichnete Bücher finden: Preise, Bestenlisten und Genres an einem Ort.">
+<meta name="tdm-reservation" content="1">
+<link rel="canonical" href="https://manuelringwald.github.io/laureo-web/suche/">
+<link rel="icon" href="../assets/laureo-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/laureo-icon.svg">
+<link rel="preload" href="../assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<header class="head">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><img src="../assets/laureo-icon.svg" alt="" width="40" height="40"><span>Laureo</span></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+<a href="../preise/">Preise</a><a href="../bestenlisten/">Bestenlisten</a><a href="../genres/">Genres</a>      <a href="../index.html#app">App</a>
+    </nav>
+    <form class="search" action="../suche/" method="get" role="search">
+      <label>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" autocomplete="off" aria-label="Buch, Autor:in oder Preis suchen" placeholder="Buch, Autor:in oder Preis">
+      </label>
+      <div class="search-results" hidden></div>
+    </form>
+    <a class="icon-btn search-link" href="../suche/" aria-label="Suche"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+    <details class="menu">
+      <summary class="icon-btn" aria-label="Menü"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav aria-label="Menü">
+<a href="../preise/">Preise</a><a href="../bestenlisten/">Bestenlisten</a><a href="../genres/">Genres</a>        <a href="../index.html#app">App</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Brotkrumen">
+  <a href="../index.html">Start</a>
+ › <span aria-current="page">Suche</span></nav>
+<h1 class="page-title">Suche</h1>
+<form class="search-page" action="../suche/" method="get" role="search">
+  <label for="q">Buch, Autor:in oder Preis</label>
+  <input id="q" type="search" name="q" autocomplete="off" placeholder="z. B. Buchpreis oder Elmiger">
+</form>
+<div id="treffer" class="card rows" hidden></div>
+<p id="keine" class="muted" hidden>Nichts gefunden. Versuch es mit einem anderen Wort oder stöbere unter <a href="../preise/">Preise</a> und <a href="../genres/">Genres</a>.</p>
+<noscript><p class="muted">Die Suche braucht JavaScript. Ohne JavaScript findest du alles über <a href="../preise/">Preise</a>, <a href="../bestenlisten/">Bestenlisten</a> und <a href="../genres/">Genres</a>.</p></noscript>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="rights">Zusammenstellung und Kurzbeschreibungen © Laureo. Übernahme, auch in Teilen, nur mit Erlaubnis. Einzelne Fakten wie Preisträger und Jahre sind frei. Nutzung für Text- und Data-Mining vorbehalten.</p>
+    <div class="foot-links">
+      <span>© 2026 Laureo · unabhängig, ohne Tracking</span>
+      <a href="../impressum.html">Impressum</a>
+      <a href="../datenschutz.html">Datenschutz</a>
+      <a href="../index.html#kontakt">Kontakt</a>
+      <span>Datenstand 04.12.2026</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
