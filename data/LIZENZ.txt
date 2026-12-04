@@ -1,0 +1,9 @@
+Laureo – Datenpaket
+
+Rechte an der Sammlung
+Die Zusammenstellung der Preise, Bestenlisten und Bücher sowie die Kurzbeschreibungen sind von uns erstellt.
+Übernahme, auch in Teilen, nur mit unserer Erlaubnis. Einzelne Fakten wie Preisträger, Jahre und Titel sind frei.
+Eine Nutzung für Text- und Data-Mining (§ 44b UrhG), etwa zum Training von KI, behalten wir uns vor.
+
+Keine offene Lizenz. Alle Rechte vorbehalten.
+Anbieter und Kontakt: https://manuelringwald.github.io/laureo-web/impressum.html
