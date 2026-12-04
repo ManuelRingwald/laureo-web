@@ -83,6 +83,7 @@ h1, h2, h3 { margin: 0; }
 p { margin: 0 0 12px; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 .muted { color: var(--ink-soft); font-size: 15px; }
+.notice { display: inline-block; margin: 4px 0 12px; padding: 6px 12px; border-radius: 10px; background: var(--plain-bg); color: var(--plain-fg); font-size: 14px; font-weight: 600; }
 .serif { font-family: var(--serif); font-weight: 600; }
 [hidden] { display: none !important; }
 
