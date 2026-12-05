@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "data_version": "2026.12.05.14",
-  "generated_at": "2026-12-05T18:41:15+00:00",
+  "data_version": "2026.12.05.15",
+  "generated_at": "2026-12-05T19:47:11+00:00",
   "min_app_version": "0.8",
   "files": {
     "taxonomy": {
@@ -11,25 +11,25 @@
     },
     "sources": {
       "path": "sources.json",
-      "sha256": "0ccbe15e518f07a4674a05cff63ab84f5342869c04ec8aaa66bdb3800f2ee3b3",
-      "bytes": 102221
+      "sha256": "2a53395b127ffbd3254739f24ba59db1e308226518415f2cd12c768a0f9255da",
+      "bytes": 102515
     },
     "books": {
       "path": "books.json",
-      "sha256": "1f60542379a1f2dfb3481b1d5e9069b331d4b0c0d84bb9b30b33585868cdf2cc",
-      "bytes": 1434450
+      "sha256": "150bda161bcd5da8aab37731e1dba73cded9ee2608fc624856637b81a2038ec0",
+      "bytes": 1446054
     },
     "entries": {
       "path": "entries.json",
-      "sha256": "3f3277433b92c432a9d6c0a141ee9ecae69f44b90fa5b60d7e17acabb604cd41",
-      "bytes": 1282628
+      "sha256": "bdbe3779e7deaab838d4ab6cc9ee3f3068cddf09d74b38da007f21481611858f",
+      "bytes": 1301717
     }
   },
   "counts": {
     "sources": 112,
-    "books": 4725,
-    "entries": 5567,
-    "winners": 1679
+    "books": 4775,
+    "entries": 5645,
+    "winners": 1757
   },
   "rights": "Alle Rechte vorbehalten",
   "tdm_reservation": 1
