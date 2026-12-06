@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "data_version": "2026.12.06.2",
-  "generated_at": "2026-12-06T06:46:29+00:00",
+  "data_version": "2026.12.06.3",
+  "generated_at": "2026-12-06T06:48:18+00:00",
   "min_app_version": "0.8",
   "files": {
     "taxonomy": {
@@ -16,8 +16,8 @@
     },
     "books": {
       "path": "books.json",
-      "sha256": "bf15e20a6576f114333c9d00dcac46e8f6cf7070aa7f7831a41ea6b73df0b6b9",
-      "bytes": 1458727
+      "sha256": "ab38179edd152a2bd1d016604170dbbc9a5c9220770708cdc039d91cf1740773",
+      "bytes": 1466640
     },
     "entries": {
       "path": "entries.json",
