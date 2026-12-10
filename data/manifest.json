@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "data_version": "2026.12.10.6",
-  "generated_at": "2026-12-10T05:57:22+00:00",
+  "data_version": "2026.12.10.7",
+  "generated_at": "2026-12-10T08:37:14+00:00",
   "min_app_version": "0.9.8",
   "files": {
     "taxonomy": {
@@ -21,8 +21,8 @@
     },
     "entries": {
       "path": "entries.json",
-      "sha256": "0f5c8746d9b0f30e3900b4fbae3dc4b9b396e7698bc5addb281ff6c3c4889140",
-      "bytes": 3972096
+      "sha256": "0d301b217892ba11b4d0f2bf495b816065854513436f1be794f725c6d1f60a6f",
+      "bytes": 3956686
     }
   },
   "counts": {
