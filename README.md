@@ -1,21 +1,23 @@
 # Laureo – Website
 
 Website von Laureo unter https://manuelringwald.github.io/laureo-web/ (GitHub Pages, Branch `main`, Ordner `/`).
-Keine Cookies, kein Tracking, keine fremden Server; Schriften liegen unter `assets/fonts/`.
+Keine Cookies, kein Tracking, keine fremden Server.
 
 **Rechte:** Keine offene Lizenz, alle Rechte vorbehalten – siehe [LIZENZ.md](LIZENZ.md).
 
 ## Was wo herkommt
 
+Seit 10.12.2026 gibt es keine erzeugten Buch- und Preisseiten mehr (Entscheidung Manuel, `docs/konzepte/website.md` im
+App-Repo).
+
 | Datei / Ordner | Herkunft | Zweck |
 |---|---|---|
-| `index.html`, `preise/`, `bestenlisten/`, `genres/`, `buch/`, `suche/`, `assets/`, `search.json`, `sitemap.xml` | **generiert** vom Workflow „Daten veröffentlichen“ im App-Repo (`python -m laureo_pipeline site`) | Startseite mit Kontakt (`index.html#kontakt`), Seiten aus unseren Daten |
-| `data/` | **generiert** vom selben Workflow | Datenpaket, aus dem die App neue Daten nachlädt |
-| `impressum.html`, `datenschutz.html`, `style.css`, `laureo-icon.svg` | handgeschrieben | Angaben nach § 5 DDG, Datenschutzerklärung (Website und App) |
-| `LIZENZ.md`, `README.md` | handgeschrieben | Rechtevorbehalt, diese Übersicht |
+| `data/` | **generiert** vom Workflow „Daten veröffentlichen“ im App-Repo (höchstens viermal täglich, nur bei Änderung) | Datenpaket, aus dem die App neue Daten nachlädt |
+| `index.html`, `README.md` | Vorlagen in `web/` im App-Repo, vom selben Workflow kopiert | Startseite mit Kontakt (`index.html#kontakt`), diese Übersicht |
+| `impressum.html`, `datenschutz.html`, `style.css`, `laureo-icon.svg`, `LIZENZ.md`, `.nojekyll` | handgeschrieben, hier gepflegt | Angaben nach § 5 DDG, Datenschutzerklärung (Website und App), Gestaltung, Rechtevorbehalt |
 
-Generierte Dateien nie von Hand ändern – der nächste Lauf überschreibt sie. Texte und Aufbau der Seiten stehen im
-App-Repo unter `pipeline/laureo_pipeline/web/`.
+`data/`, `index.html` und `README.md` nie hier ändern – der nächste Lauf überschreibt sie. Änderungen an Startseite oder
+README im App-Repo unter `web/`.
 
 ## Wo eintragen
 
