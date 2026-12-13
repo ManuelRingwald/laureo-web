@@ -12,7 +12,7 @@ App-Repo).
 
 | Datei / Ordner | Herkunft | Zweck |
 |---|---|---|
-| `data/` | **generiert** vom Workflow „Daten veröffentlichen“ im App-Repo (höchstens viermal täglich, nur bei Änderung) | Datenpaket, aus dem die App neue Daten nachlädt |
+| `data/` | **generiert** vom Workflow „Daten veröffentlichen“ im App-Repo (stündlich, nur bei Änderung) | Datenpaket, aus dem die App neue Daten nachlädt |
 | `index.html`, `README.md` | Vorlagen in `web/` im App-Repo, vom selben Workflow kopiert | Startseite mit Kontakt (`index.html#kontakt`), diese Übersicht |
 | `impressum.html`, `datenschutz.html`, `style.css`, `laureo-icon.svg`, `LIZENZ.md`, `.nojekyll` | handgeschrieben, hier gepflegt | Angaben nach § 5 DDG, Datenschutzerklärung (Website und App), Gestaltung, Rechtevorbehalt |
 
