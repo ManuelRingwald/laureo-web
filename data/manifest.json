@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "data_version": "2026.12.21.3",
-  "generated_at": "2026-12-21T04:27:33+00:00",
+  "data_version": "2026.12.21.4",
+  "generated_at": "2026-12-21T08:08:07+00:00",
   "min_app_version": "0.12.1",
   "files": {
     "taxonomy": {
@@ -26,8 +26,8 @@
     },
     "match": {
       "path": "match.json",
-      "sha256": "7c3d9b1993b919ca48e7dddc613632beedddf945e77048309c28e14a4bdbc4cc",
-      "bytes": 1214756
+      "sha256": "0cfa79695b24c6369eba4a31e2eacb3f953cfd9f77bfe1b99ab08a28c9457413",
+      "bytes": 1159376
     }
   },
   "counts": {
@@ -35,7 +35,7 @@
     "books": 12710,
     "entries": 16933,
     "winners": 4365,
-    "anchors": 5479
+    "anchors": 5481
   },
   "rights": "Alle Rechte vorbehalten",
   "tdm_reservation": 1
