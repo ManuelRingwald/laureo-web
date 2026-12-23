@@ -1,0 +1,63 @@
+name: Website bauen
+
+# Vorlage für ManuelRingwald/laureo-web, Datei .github/workflows/pages.yml (einmal von Hand anlegen,
+# docs/SETUP-MAC.md Abschnitt 10 „Apple Books“; Konzept docs/konzepte/apple-books.md im Repo laureo).
+#
+# Liefert die Website über GitHub Pages aus (Quelle „GitHub Actions“ statt „Deploy from a branch“):
+# den Stand von main (Startseite, Seiten und das Daten-Paket in data/, geschrieben von publish-web.yml)
+# und dazu data/apple-books.json aus dem Branch apple-books. Den Branch ersetzt der Lauf auf dem Mac
+# (`lauf.sh applebooks`) bei jeder Änderung durch genau einen neuen Commit, damit keine Historie
+# der Listen entsteht; danach startet er diesen Workflow per workflow_dispatch. So ändert ein Abruf
+# weder main noch das Manifest, und `rsync --delete` in publish-web.yml kann die Datei nicht löschen.
+#
+# Läuft auf GitHub-Runnern (öffentliches Repo: kostenlos). Nie self-hosted: Ein öffentliches Repo darf
+# keinen Code auf dem Mac ausführen (docs/konzepte/mac-datenwerk.md, Sicherheit).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Stand von main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Apple Books dazulegen
+        run: |
+          # Never fail the site for Apple Books: without a readable file the site goes out without it.
+          if git fetch --quiet --depth=1 origin apple-books 2>/dev/null &&
+            git show FETCH_HEAD:apple-books.json > "$RUNNER_TEMP/apple-books.json" &&
+            jq -e .fetched_at "$RUNNER_TEMP/apple-books.json" > /dev/null; then
+            mkdir -p data
+            mv "$RUNNER_TEMP/apple-books.json" data/apple-books.json
+            echo "Apple Books: $(jq -r .fetched_at data/apple-books.json)" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Apple Books fehlt oder ist unlesbar: Website ohne Apple Books." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      # Excludes .git and .github by default.
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
