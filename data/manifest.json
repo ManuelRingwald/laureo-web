@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "data_version": "2026.12.23.5",
-  "generated_at": "2026-12-23T06:27:26+00:00",
+  "data_version": "2026.12.23.11",
+  "generated_at": "2026-12-23T14:27:55+00:00",
   "min_app_version": "0.12.1",
   "files": {
     "taxonomy": {
@@ -11,29 +11,29 @@
     },
     "sources": {
       "path": "sources.json",
-      "sha256": "e092a4ac91c1bab65334a25ed02db136f0ef6fda2ca53d3d088129ba680cf996",
-      "bytes": 109242
+      "sha256": "891ef920ddfde281618f7e737fc3bacb774dcb783a99902bde06ef87da5911ce",
+      "bytes": 109235
     },
     "books": {
       "path": "books.json",
-      "sha256": "16df0ebb58481f9cc10c2fd5f4459744001cdda3f63a415229a0bebfa684ea4b",
-      "bytes": 4293246
+      "sha256": "e5e8789681683aa979502b039db2cc02448d5465651bfb834e3ba52a3afdec99",
+      "bytes": 4239433
     },
     "entries": {
       "path": "entries.json",
-      "sha256": "ea483fbff08d70fa6b60b43b43925eeff2329679dba79ba49225e5a082cc4393",
-      "bytes": 4117748
+      "sha256": "755022a5563f0a17996818e37f1961d2a201f04b5b3b3be40f7a04e5c36f87f7",
+      "bytes": 3843188
     },
     "match": {
       "path": "match.json",
-      "sha256": "0cfa79695b24c6369eba4a31e2eacb3f953cfd9f77bfe1b99ab08a28c9457413",
-      "bytes": 1159376
+      "sha256": "448033e0b98d62476c8dd66d550ff84c2a9ca4291b83b8af5d174014c7252701",
+      "bytes": 1158792
     }
   },
   "counts": {
     "sources": 112,
-    "books": 12710,
-    "entries": 16933,
+    "books": 12404,
+    "entries": 16368,
     "winners": 4365,
     "anchors": 5481
   },

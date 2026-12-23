@@ -15,6 +15,8 @@ App-Repo).
 | `data/` | **generiert** vom Workflow „Daten veröffentlichen“ im App-Repo (stündlich, nur bei Änderung) | Datenpaket, aus dem die App neue Daten nachlädt |
 | `index.html`, `README.md` | Vorlagen in `web/` im App-Repo, vom selben Workflow kopiert | Startseite mit Kontakt (`index.html#kontakt`), diese Übersicht |
 | `impressum.html`, `datenschutz.html`, `style.css`, `laureo-icon.svg`, `LIZENZ.md`, `.nojekyll` | handgeschrieben, hier gepflegt | Angaben nach § 5 DDG, Datenschutzerklärung (Website und App), Gestaltung, Rechtevorbehalt |
+| `.github/workflows/pages.yml` | Vorlage `web/workflows/pages.yml` im App-Repo, einmal von Hand angelegt | baut die Website (GitHub Pages, Quelle „GitHub Actions“): `main` plus `data/apple-books.json` |
+| Branch `apple-books` | **generiert** vom Lauf `lauf.sh applebooks` auf dem Mac, genau ein Commit, bei jeder Änderung ersetzt | aktuelle Listen von Apple Books (Top 100 Hörbücher und E-Books) für die App, ohne Historie |
 
 `data/`, `index.html` und `README.md` nie hier ändern – der nächste Lauf überschreibt sie. Änderungen an Startseite oder
 README im App-Repo unter `web/`.
