@@ -1,7 +1,8 @@
-# Laureo – Website
+# Bookudos – Website
 
-Website von Laureo unter https://manuelringwald.github.io/laureo-web/ (GitHub Pages, Branch `main`, Ordner `/`).
-Keine Cookies, kein Tracking, keine fremden Server.
+Website von Bookudos (bis 0.14.0 „Laureo“) unter https://manuelringwald.github.io/laureo-web/ (GitHub Pages, Branch `main`, Ordner `/`).
+Keine Cookies, kein Tracking, keine fremden Server. Der sichtbare Name ist seit 23.12.2026 „Bookudos“; technische
+Namen bleiben (Repo `laureo-web`, Adresse, `laureo-icon.svg`, Mailadresse).
 
 **Rechte:** Keine offene Lizenz, alle Rechte vorbehalten – siehe [LIZENZ.md](LIZENZ.md).
 
@@ -29,5 +30,6 @@ README im App-Repo unter `web/`.
 ## Pflege
 
 - Die Datenschutzerklärung muss zur App passen. Ändert sich die App (Nachladen, Partnerlinks, Mitteilungen), beide Texte
-  gemeinsam anpassen (`app/Laureo/Resources/legal.json` im App-Repo).
+  gemeinsam anpassen (`app/Laureo/Resources/legal.json` im App-Repo; dort steht der Name als `{app}`, die App setzt
+  „Bookudos“ ein).
 - Kommentierte Abschnitte im Impressum aktivieren, sobald sie zutreffen (Steuernummer/ID nach der Gewerbeanmeldung).
