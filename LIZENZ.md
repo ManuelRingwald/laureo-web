@@ -2,9 +2,8 @@
 
 **Keine offene Lizenz. Alle Rechte vorbehalten.**
 
-Dieses Repository enthält die Website von Laureo (https://manuelringwald.github.io/laureo-web/):
-die Seiten zu Preisen, Bestenlisten, Genres und Büchern, die Suche (`search.json`), die handgeschriebenen Seiten
-(Impressum, Datenschutz) und das Datenpaket für die App im Ordner `data/`.
+Dieses Repository enthält die Website von Bookudos (https://manuelringwald.github.io/laureo-web/):
+die Startseite, die handgeschriebenen Seiten (Impressum, Datenschutz) und das Datenpaket für die App im Ordner `data/`.
 
 ## Was gilt
 
