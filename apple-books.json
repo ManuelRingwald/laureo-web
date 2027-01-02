@@ -1,0 +1,1890 @@
+{
+ "schema_version": 1,
+ "fetched_at": "2027-01-02T12:30:09+01:00",
+ "audiobooks": {
+  "url": "https://books.apple.com/de/charts/audiobooks",
+  "items": [
+   {
+    "rank": 1,
+    "apple_id": "1770060677",
+    "title": "Eisige Nacht - Ein Norwegen-Krimi",
+    "author": "Niklas Sonnenschein",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 2,
+    "apple_id": "1442189567",
+    "title": "Harry Potter und der Stein der Weisen",
+    "author": "J. K. Rowling",
+    "genre": "Kinder und Jugend",
+    "book": "harry-potter-und-der-stein-der-weisen"
+   },
+   {
+    "rank": 3,
+    "apple_id": "6817963036",
+    "title": "Fleischpflanzerl-Misere",
+    "author": "Rita Falk",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 4,
+    "apple_id": "1858532121",
+    "title": "Dungeon Crawler Carl",
+    "author": "Matt Dinniman",
+    "genre": "Science-Fiction und Fantasy",
+    "book": "dungeon-crawler-carl"
+   },
+   {
+    "rank": 5,
+    "apple_id": "1442123753",
+    "title": "Harry Potter und die Kammer des Schreckens",
+    "author": "J. K. Rowling",
+    "genre": "Kinder und Jugend",
+    "book": "harry-potter-und-die-kammer-des-schrecke"
+   },
+   {
+    "rank": 6,
+    "apple_id": "1500352652",
+    "title": "Die Känguru-Chroniken",
+    "author": "Marc-Uwe Kling",
+    "genre": "Comedy",
+    "book": "die-kanguru-chroniken"
+   },
+   {
+    "rank": 7,
+    "apple_id": "1847910478",
+    "title": "Die Känguru-Rebellion",
+    "author": "Marc-Uwe Kling",
+    "genre": "Comedy",
+    "book": "die-kanguru-rebellion"
+   },
+   {
+    "rank": 8,
+    "apple_id": "6823326880",
+    "title": "Afrika",
+    "author": "Daniel Kehlmann",
+    "genre": "Belletristik",
+    "genres": [
+     "geschichte"
+    ]
+   },
+   {
+    "rank": 9,
+    "apple_id": "6835959814",
+    "title": "Das Revier",
+    "author": "Mark Dawson",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 10,
+    "apple_id": "6767566127",
+    "title": "Die verschlossene Tür",
+    "author": "Freida McFadden",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 11,
+    "apple_id": "1727073781",
+    "title": "Eine Hochzeit und ein Todesfall",
+    "author": "Fiona Leitch",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 12,
+    "apple_id": "6824928937",
+    "title": "Der Nachtzug",
+    "author": "Sebastian Fitzek",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 13,
+    "apple_id": "1810281355",
+    "title": "Das Familienfest",
+    "author": "B.P. Walter",
+    "genre": "Belletristik",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 14,
+    "apple_id": "6799523771",
+    "title": "Letzte Runde für Tisch 7",
+    "author": "Volker Klüpfel",
+    "genre": "Belletristik",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 15,
+    "apple_id": "1442705862",
+    "title": "Harry Potter und der Halbblutprinz",
+    "author": "J. K. Rowling",
+    "genre": "Kinder und Jugend",
+    "book": "harry-potter-und-der-halbblutprinz"
+   },
+   {
+    "rank": 16,
+    "apple_id": "1442079750",
+    "title": "Harry Potter und der Feuerkelch",
+    "author": "J. K. Rowling",
+    "genre": "Kinder und Jugend",
+    "book": "harry-potter-und-der-feuerkelch"
+   },
+   {
+    "rank": 17,
+    "apple_id": "1450302424",
+    "title": "Das Café am Rande der Welt [The Cafe on the Edge of the World]: Eine Erzählung über den Sinn des Lebens [A Narrative About the Meaning of Life]",
+    "author": "John Strelecky",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 18,
+    "apple_id": "6833310051",
+    "title": "The Dungeon Anarchist's Cookbook - Rasender Wahnsinn",
+    "author": "Matt Dinniman",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 19,
+    "apple_id": "1790820684",
+    "title": "Suddenly Falling For You - Falsche Momente, Echte Gefühle",
+    "author": "Philippa L. Andersson",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 20,
+    "apple_id": "1589234142",
+    "title": "Das NEINhorn und die SchLANGEWEILE",
+    "author": "Marc-Uwe Kling, Astrid Henn",
+    "genre": "Kinder und Jugend",
+    "book": "das-neinhorn-und-die-schlangeweile"
+   },
+   {
+    "rank": 21,
+    "apple_id": "1849965027",
+    "title": "Fourth Wing : Das Hörspiel - Teil 2 von 2",
+    "author": "Rebecca Yarros",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 22,
+    "apple_id": "6807026830",
+    "title": "Wir verlieren dieses Land",
+    "author": "Liv von Boetticher",
+    "genre": "Sachbücher",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 23,
+    "apple_id": "6813096438",
+    "title": "New Memories",
+    "author": "Lilly Lucas",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 24,
+    "apple_id": "1823702228",
+    "title": "Rückkehr nach Ellis Island",
+    "author": "Rhys Bowen & Clare Broyles",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 25,
+    "apple_id": "1895031519",
+    "title": "Happy Brain",
+    "author": "Stefan Kölsch",
+    "genre": "Sachbücher",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 26,
+    "apple_id": "6773670526",
+    "title": "Todesstille über Föhr",
+    "author": "Cornelia Härtl",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 27,
+    "apple_id": "1733001641",
+    "title": "Das vergiftete Fest",
+    "author": "Christian Homma & Elisabeth Frank",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 28,
+    "apple_id": "1615403867",
+    "title": "Mord an der Upper East Side",
+    "author": "Rhys Bowen",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 29,
+    "apple_id": "1894065232",
+    "title": "Pony Show",
+    "author": "Juli Zeh",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 30,
+    "apple_id": "1435723615",
+    "title": "Der Herr der Ringe. Zweiter Teil: Die zwei Türme",
+    "author": "J. R. R. Tolkien",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 31,
+    "apple_id": "1834872690",
+    "title": "Der Cleaner",
+    "author": "Mark Dawson",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 32,
+    "apple_id": "1713198616",
+    "title": "Mord am Broadway",
+    "author": "Rhys Bowen",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 33,
+    "apple_id": "6766512137",
+    "title": "Die Familie nebenan - Wenn deine Nachbarn etwas verbergen...",
+    "author": "B P Walter",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 34,
+    "apple_id": "1687737000",
+    "title": "Fourth Wing – Flammengeküsst",
+    "author": "Rebecca Yarros",
+    "genre": "Liebesromane",
+    "book": "fourth-wing-flammengekusst"
+   },
+   {
+    "rank": 35,
+    "apple_id": "1436190359",
+    "title": "Nurejews Hund",
+    "author": "Elke Heidenreich",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 36,
+    "apple_id": "1586177656",
+    "title": "The Gate of the Feral Gods: Dungeon Crawler Carl, Book 4",
+    "author": "Matt Dinniman",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 37,
+    "apple_id": "1807980252",
+    "title": "Die Ehefrau – Was hat sie zu verbergen?",
+    "author": "Freida McFadden",
+    "genre": "Belletristik",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 38,
+    "apple_id": "1442079902",
+    "title": "Harry Potter und der Gefangene von Askaban",
+    "author": "J. K. Rowling",
+    "genre": "Kinder und Jugend",
+    "book": "harry-potter-und-der-gefangene-von-askaban"
+   },
+   {
+    "rank": 39,
+    "apple_id": "1537553155",
+    "title": "Begraben",
+    "author": "Blake Pierce",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 40,
+    "apple_id": "1765130303",
+    "title": "Sie finden dich nie",
+    "author": "Cara Hunter",
+    "genre": "Belletristik",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 41,
+    "apple_id": "1610423231",
+    "title": "Die Wut, die bleibt",
+    "author": "Mareike Fallwickl",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 42,
+    "apple_id": "1498775335",
+    "title": "Das NEINhorn",
+    "author": "Marc-Uwe Kling, Astrid Henn",
+    "genre": "Kinder und Jugend",
+    "book": "das-neinhorn"
+   },
+   {
+    "rank": 43,
+    "apple_id": "1839879244",
+    "title": "Apfelstrudel-Alibi",
+    "author": "Rita Falk",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 44,
+    "apple_id": "1837952913",
+    "title": "The Secret of Secrets",
+    "author": "Dan Brown",
+    "genre": "Krimis und Thriller",
+    "book": "the-secret-of-secrets"
+   },
+   {
+    "rank": 45,
+    "apple_id": "1894105721",
+    "title": "Kalte Tage",
+    "author": "Charlotte Link",
+    "genre": "Belletristik",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 46,
+    "apple_id": "1707197769",
+    "title": "Iron Flame – Flammengeküsst",
+    "author": "Rebecca Yarros",
+    "genre": "Science-Fiction und Fantasy",
+    "book": "iron-flame-flammengekusst"
+   },
+   {
+    "rank": 47,
+    "apple_id": "1693299213",
+    "title": "Mord auf dem Atlantik",
+    "author": "Rhys Bowen",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 48,
+    "apple_id": "1668845586",
+    "title": "22 Bahnen",
+    "author": "Caroline Wahl",
+    "genre": "Belletristik",
+    "book": "22-bahnen"
+   },
+   {
+    "rank": 49,
+    "apple_id": "1894920033",
+    "title": "Ein unglücklicher Tod",
+    "author": "Peter Grainger",
+    "genre": "Belletristik",
+    "book": "ein-unglucklicher-tod"
+   },
+   {
+    "rank": 50,
+    "apple_id": "6832576888",
+    "title": "Der Tod schickt keine Neujahrsgrüße",
+    "author": "Susanne Hanika",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 51,
+    "apple_id": "1435742775",
+    "title": "Der Hobbit",
+    "author": "J. R. R. Tolkien",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 52,
+    "apple_id": "1484373123",
+    "title": "Die Therapie",
+    "author": "Sebastian Fitzek",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 53,
+    "apple_id": "1824521981",
+    "title": "Erea - Die Erste Waffe Lykaons",
+    "author": "Arin Wolf",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 54,
+    "apple_id": "6838346647",
+    "title": "Mörderische Delikatessen",
+    "author": "Jill Kaltenborn",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 55,
+    "apple_id": "1884757737",
+    "title": "Pain – Du sollst leiden",
+    "author": "S.T. Abby",
+    "genre": "Belletristik",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 56,
+    "apple_id": "6808190033",
+    "title": "Bibi & Tina, Folge 126: Vorweihnachtschaos",
+    "author": "Anna Haslehner",
+    "genre": "Kinder und Jugend",
+    "young": true
+   },
+   {
+    "rank": 57,
+    "apple_id": "1847334723",
+    "title": "Blutiger Fjord",
+    "author": "Niklas Sonnenschein",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 58,
+    "apple_id": "1699357143",
+    "title": "Der Krieg mit den Molchen",
+    "author": "Karel Čapek",
+    "genre": "Klassiker",
+    "book": "der-krieg-mit-den-molchen"
+   },
+   {
+    "rank": 59,
+    "apple_id": "1563488913",
+    "title": "Die 1%-Methode – Minimale Veränderung, maximale Wirkung",
+    "author": "James Clear",
+    "genre": "Sachbücher",
+    "book": "die-1-methode-minimale-veranderung-maxim"
+   },
+   {
+    "rank": 60,
+    "apple_id": "1436303699",
+    "title": "Endlich Nichtraucher",
+    "author": "Allen Carr",
+    "genre": "Sport",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 61,
+    "apple_id": "6836983912",
+    "title": "So gesehen natürlich lustig",
+    "author": "Horst Evers",
+    "genre": "Comedy",
+    "genres": [
+     "humor"
+    ]
+   },
+   {
+    "rank": 62,
+    "apple_id": "1548507467",
+    "title": "Hegels Welt",
+    "author": "Jürgen Kaube",
+    "genre": "Biografien und Memoiren",
+    "book": "hegels-welt"
+   },
+   {
+    "rank": 63,
+    "apple_id": "1742962702",
+    "title": "Mind Magic: Wie du dein bestes Leben manifestierst - neurowissenschaftlich erklärt",
+    "author": "James R. Doty",
+    "genre": "Sachbücher",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 64,
+    "apple_id": "1750610250",
+    "title": "Jetzt! Die Kraft der Gegenwart",
+    "author": "Eckhart Tolle",
+    "genre": "Ratgeber",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 65,
+    "apple_id": "1868926983",
+    "title": "Pina fällt aus",
+    "author": "Vera Zischke",
+    "genre": "Belletristik",
+    "book": "pina-fallt-aus"
+   },
+   {
+    "rank": 66,
+    "apple_id": "6838344989",
+    "title": "Ein verhängnisvoller Sieg",
+    "author": "Matthew Costello & Neil Richards",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 67,
+    "apple_id": "6818589036",
+    "title": "Blackout",
+    "author": "Mark Dawson",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 68,
+    "apple_id": "6840923450",
+    "title": "Lust – Macht – Begehren",
+    "author": "Julia Henchen",
+    "genre": "Sachbücher",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 69,
+    "apple_id": "1894104639",
+    "title": "Broder",
+    "author": "Dörte Hansen",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 70,
+    "apple_id": "1847331427",
+    "title": "Der Tod verlangt Applaus",
+    "author": "Fiona Leitch",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 71,
+    "apple_id": "6823436424",
+    "title": "Der Vogelkönig",
+    "author": "Eva Fretheim",
+    "genre": "Krimis und Thriller",
+    "book": "der-vogelkonig"
+   },
+   {
+    "rank": 72,
+    "apple_id": "1894063605",
+    "title": "Orlandos Vermächtnis",
+    "author": "Harry Whittaker",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 73,
+    "apple_id": "1839925924",
+    "title": "Frozen Hearts",
+    "author": "Rebecca Baker",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 74,
+    "apple_id": "6776122208",
+    "title": "22 Kurzgeschichten, die dein Leben entschleunigen werden",
+    "author": "Johann Kraunes",
+    "genre": "Sachbücher",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 75,
+    "apple_id": "1435690967",
+    "title": "Heimsuchung",
+    "author": "Jenny Erpenbeck",
+    "genre": "Belletristik",
+    "book": "heimsuchung"
+   },
+   {
+    "rank": 76,
+    "apple_id": "1870278756",
+    "title": "Ungelöst – Die erste Zeugin",
+    "author": "Arno Strobel",
+    "genre": "Belletristik",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 77,
+    "apple_id": "1852659663",
+    "title": "Die Psychiaterin – Wurde ihr der Job zum Verhängnis?",
+    "author": "Freida McFadden",
+    "genre": "Belletristik",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 78,
+    "apple_id": "1429293584",
+    "title": "Red Rising - Red Rising 1",
+    "author": "Pierce Brown",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "scifi"
+    ]
+   },
+   {
+    "rank": 79,
+    "apple_id": "1500583783",
+    "title": "QualityLand",
+    "author": "Marc-Uwe Kling",
+    "genre": "Belletristik",
+    "book": "qualityland"
+   },
+   {
+    "rank": 80,
+    "apple_id": "1644675445",
+    "title": "Zur See",
+    "author": "Dörte Hansen",
+    "genre": "Sachbücher",
+    "book": "zur-see"
+   },
+   {
+    "rank": 81,
+    "apple_id": "6769001268",
+    "title": "Die innere Oma",
+    "author": "Franca Cerutti",
+    "genre": "Ratgeber",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 82,
+    "apple_id": "1436087636",
+    "title": "Altes Land",
+    "author": "Dörte Hansen",
+    "genre": "Belletristik",
+    "book": "altes-land"
+   },
+   {
+    "rank": 83,
+    "apple_id": "1651471090",
+    "title": "Mimik",
+    "author": "Sebastian Fitzek",
+    "genre": "Krimis und Thriller",
+    "book": "mimik"
+   },
+   {
+    "rank": 84,
+    "apple_id": "6803545831",
+    "title": "Hex and Hexability – Verzaubert verliebt",
+    "author": "Kate Johnson",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "comic",
+     "liebe",
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 85,
+    "apple_id": "1484016014",
+    "title": "Der Ermittler",
+    "author": "Lee Child",
+    "genre": "Belletristik",
+    "book": "der-ermittler"
+   },
+   {
+    "rank": 86,
+    "apple_id": "1470197588",
+    "title": "The Secret - Das Geheimnis",
+    "author": "Rhonda Byrne",
+    "genre": "Ratgeber",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 87,
+    "apple_id": "1435820400",
+    "title": "Unterleuten",
+    "author": "Juli Zeh",
+    "genre": "Belletristik",
+    "book": "unterleuten"
+   },
+   {
+    "rank": 88,
+    "apple_id": "6770996457",
+    "title": "Der erste letzte Tag",
+    "author": "Sebastian Fitzek",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 89,
+    "apple_id": "6823906522",
+    "title": "Stumme Fjorde",
+    "author": "Michael Hjorth & Bjarni Thorsson",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 90,
+    "apple_id": "6847167639",
+    "title": "Die letzte Arche 6",
+    "author": "Joshua Tree",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "scifi",
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 91,
+    "apple_id": "1426714786",
+    "title": "Niccolò Machiavelli: Der Fürst",
+    "author": "Jürgen Fritsche",
+    "genre": "Sachbücher",
+    "genres": [
+     "gesellschaft"
+    ]
+   },
+   {
+    "rank": 92,
+    "apple_id": "1662205272",
+    "title": "Die Eiskönigin - Völlig Unverfroren",
+    "author": "Die Eiskönigin",
+    "genre": "Kinder und Jugend",
+    "young": true
+   },
+   {
+    "rank": 93,
+    "apple_id": "1807042227",
+    "title": "Die Assistentin",
+    "author": "Caroline Wahl",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 94,
+    "apple_id": "1500627563",
+    "title": "Das Schranner-Konzept®",
+    "author": "Matthias Schranner",
+    "genre": "Wirtschaft",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 95,
+    "apple_id": "1740077863",
+    "title": "Der Stachel des Todes",
+    "author": "Katharina Schendel",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 96,
+    "apple_id": "1688530008",
+    "title": "The Silmarillion",
+    "author": "J. R. R. Tolkien & Christopher Tolkien",
+    "genre": "Belletristik",
+    "genres": [
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 97,
+    "apple_id": "1851241234",
+    "title": "Blutrote Briefe",
+    "author": "Jill Kaltenborn",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 98,
+    "apple_id": "1650187395",
+    "title": "Feldpost",
+    "author": "Mechtild Borrmann",
+    "genre": "Belletristik"
+   },
+   {
+    "rank": 99,
+    "apple_id": "1848956365",
+    "title": "Gesamtausgabe - Die Tochter der Wölfe",
+    "author": "Michelle Madow & Lucy Leopold",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "scifi",
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 100,
+    "apple_id": "1426418405",
+    "title": "Gesund durch Meditation",
+    "author": "Jon Kabat-Zinn",
+    "genre": "Religion und Spiritualität",
+    "genres": [
+     "wissen"
+    ]
+   }
+  ]
+ },
+ "ebooks": {
+  "url": "https://books.apple.com/de/charts/top-paid",
+  "items": [
+   {
+    "rank": 1,
+    "apple_id": "1620052797",
+    "title": "Elternhaus",
+    "author": "Jennifer Mentges",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 2,
+    "apple_id": "6758316222",
+    "title": "Grenzfall – Die Wut in seinem Blick",
+    "author": "Anna Schneider",
+    "genre": "Weibliche Spürnasen",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 3,
+    "apple_id": "6830374950",
+    "title": "Der Intrigant",
+    "author": "M W Craven",
+    "genre": "Polizeiromane",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 4,
+    "apple_id": "6741540349",
+    "title": "Tote Seelen singen nicht",
+    "author": "Jussi Adler-Olsen, Stine Bolther & Line Holm",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 5,
+    "apple_id": "6761787390",
+    "title": "Sinful Hearts",
+    "author": "Jagger Cole",
+    "genre": "New Adult-Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 6,
+    "apple_id": "6760749845",
+    "title": "Suits & Scandals - Office Heat",
+    "author": "Katy Crown",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 7,
+    "apple_id": "6836590105",
+    "title": "Zorniges Sylt",
+    "author": "Thomas Herzberg",
+    "genre": "Polizeiromane",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 8,
+    "apple_id": "6761787370",
+    "title": "Für ein Leben mit dir",
+    "author": "Dani Atkins",
+    "genre": "Zeitgenössische Liebesromane",
+    "genres": [
+     "liebe",
+     "familie"
+    ]
+   },
+   {
+    "rank": 9,
+    "apple_id": "6754519980",
+    "title": "Yesteryear",
+    "author": "Caro Claire Burke",
+    "genre": "Belletristik und Literatur",
+    "book": "yesteryear"
+   },
+   {
+    "rank": 10,
+    "apple_id": "1485709958",
+    "title": "Die 1%-Methode – Minimale Veränderung, maximale Wirkung",
+    "author": "James Clear",
+    "genre": "Psychologie",
+    "book": "die-1-methode-minimale-veranderung-maxim"
+   },
+   {
+    "rank": 11,
+    "apple_id": "1573057834",
+    "title": "Das einzige Buch, das Du über Finanzen lesen solltest",
+    "author": "Thomas Kehl & Mona Linke",
+    "genre": "Persönliche Finanzen",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 12,
+    "apple_id": "6757167753",
+    "title": "Perry Rhodan 3411: Nichts-Null",
+    "author": "Christian Montillon & Marie Erikson",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "scifi",
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 13,
+    "apple_id": "6793918255",
+    "title": "Friedhofsmädchen",
+    "author": "Camilla Läckberg",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 14,
+    "apple_id": "6761169213",
+    "title": "Das Tal der toten Mädchen",
+    "author": "Jo Spain",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 15,
+    "apple_id": "1037199369",
+    "title": "Harry Potter und der Stein der Weisen",
+    "author": "J. K. Rowling",
+    "genre": "Action und Abenteuer für Kinder",
+    "book": "harry-potter-und-der-stein-der-weisen"
+   },
+   {
+    "rank": 16,
+    "apple_id": "6742691753",
+    "title": "Die LET THEM Theorie",
+    "author": "Mel Robbins",
+    "genre": "Psychologie",
+    "book": "die-let-them-theorie"
+   },
+   {
+    "rank": 17,
+    "apple_id": "6743482008",
+    "title": "My Perfect Office Love",
+    "author": "Katy Crown",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 18,
+    "apple_id": "1574499088",
+    "title": "In ewiger Freundschaft",
+    "author": "Nele Neuhaus",
+    "genre": "Polizeiromane",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 19,
+    "apple_id": "6808540559",
+    "title": "Tee? Kaffee? Mord! - Folge 41: Die Lügen der Toten",
+    "author": "Ellen Barksdale",
+    "genre": "Cosy Crime",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 20,
+    "apple_id": "6761610900",
+    "title": "Der Strom",
+    "author": "Lars Heising",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 21,
+    "apple_id": "6795679413",
+    "title": "Can You Keep a Secret?",
+    "author": "Emily Rudolf",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 22,
+    "apple_id": "6450368402",
+    "title": "Iron Flame – Flammengeküsst",
+    "author": "Rebecca Yarros",
+    "genre": "Fantasy",
+    "book": "iron-flame-flammengekusst"
+   },
+   {
+    "rank": 23,
+    "apple_id": "1230008493",
+    "title": "Weiße Nächte",
+    "author": "Fjodor Dostojewski",
+    "genre": "Belletristik und Literatur"
+   },
+   {
+    "rank": 24,
+    "apple_id": "6743946462",
+    "title": "Die Briefeschreiberin",
+    "author": "Virginia Evans",
+    "genre": "Belletristik und Literatur",
+    "book": "die-briefeschreiberin"
+   },
+   {
+    "rank": 25,
+    "apple_id": "6849143045",
+    "title": "G. F. Unger 2409",
+    "author": "G. F. Unger",
+    "genre": "Belletristik und Literatur",
+    "genres": [
+     "geschichte",
+     "spannung"
+    ]
+   },
+   {
+    "rank": 26,
+    "apple_id": "6762279934",
+    "title": "It's Not Her – Du kennst sie nicht wirklich",
+    "author": "Mary Kubica",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 27,
+    "apple_id": "6443992664",
+    "title": "Fourth Wing – Flammengeküsst",
+    "author": "Rebecca Yarros",
+    "genre": "Fantasy",
+    "book": "fourth-wing-flammengekusst"
+   },
+   {
+    "rank": 28,
+    "apple_id": "6761610868",
+    "title": "Kopflos",
+    "author": "Elsa Swärd & Cornelia Swärd",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 29,
+    "apple_id": "6447589961",
+    "title": "Teufelsinsel",
+    "author": "Anne Mette Hancock",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 30,
+    "apple_id": "6743946951",
+    "title": "Kill for Me",
+    "author": "Steve Cavanagh",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 31,
+    "apple_id": "1538160499",
+    "title": "Stay away from Gretchen",
+    "author": "Susanne Abel",
+    "genre": "Literarische Belletristik"
+   },
+   {
+    "rank": 32,
+    "apple_id": "6761531172",
+    "title": "Alles wird Asche",
+    "author": "Nele Neuhaus",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 33,
+    "apple_id": "6760581947",
+    "title": "Secret – Du sollst mich fürchten",
+    "author": "S.T. Abby",
+    "genre": "Krimis und Thriller",
+    "book": "secret-du-sollst-mich-furchten"
+   },
+   {
+    "rank": 34,
+    "apple_id": "1489306100",
+    "title": "Kingsbridge - Der Morgen einer neuen Zeit",
+    "author": "Ken Follett",
+    "genre": "Historische Romane",
+    "book": "kingsbridge-der-morgen-einer-neuen-zeit"
+   },
+   {
+    "rank": 35,
+    "apple_id": "6749454255",
+    "title": "Oxen. Interregnum",
+    "author": "Jens Henrik Jensen",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 36,
+    "apple_id": "468076701",
+    "title": "Amokspiel",
+    "author": "Sebastian Fitzek",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 37,
+    "apple_id": "6761611796",
+    "title": "Der Unfall – Kannst du deinen Rettern trauen?",
+    "author": "Freida McFadden",
+    "genre": "Krimis und Thriller",
+    "book": "der-unfall-kannst-du-deinen-rettern-trau"
+   },
+   {
+    "rank": 38,
+    "apple_id": "6793701225",
+    "title": "Wolf Point",
+    "author": "Lisa Howells",
+    "genre": "Polizeiromane",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 39,
+    "apple_id": "6845641893",
+    "title": "Der Himmel über unseren Träumen",
+    "author": "Heidi Rehn",
+    "genre": "Belletristik und Literatur",
+    "genres": [
+     "geschichte"
+    ]
+   },
+   {
+    "rank": 40,
+    "apple_id": "6793701218",
+    "title": "Afrika",
+    "author": "Daniel Kehlmann",
+    "genre": "Historische Romane",
+    "genres": [
+     "geschichte"
+    ]
+   },
+   {
+    "rank": 41,
+    "apple_id": "6483938172",
+    "title": "Das Kalendermädchen",
+    "author": "Sebastian Fitzek",
+    "genre": "Krimis und Thriller",
+    "book": "das-kalendermadchen"
+   },
+   {
+    "rank": 42,
+    "apple_id": "1312249546",
+    "title": "Der Ernährungskompass",
+    "author": "Bas Kast",
+    "genre": "Ernährung und Diät",
+    "genres": [
+     "wissen"
+    ]
+   },
+   {
+    "rank": 43,
+    "apple_id": "1168529653",
+    "title": "Das Fundament der Ewigkeit",
+    "author": "Ken Follett",
+    "genre": "Historische Romane",
+    "book": "das-fundament-der-ewigkeit"
+   },
+   {
+    "rank": 44,
+    "apple_id": "6754520062",
+    "title": "Die Psychiaterin – Wurde ihr der Job zum Verhängnis?",
+    "author": "Freida McFadden",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 45,
+    "apple_id": "6849144039",
+    "title": "John Sinclair 2530",
+    "author": "Marie Erikson",
+    "genre": "Horror",
+    "genres": [
+     "fantasy",
+     "spannung"
+    ]
+   },
+   {
+    "rank": 46,
+    "apple_id": "6761613030",
+    "title": "Kalte Tage",
+    "author": "Charlotte Link",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 47,
+    "apple_id": "6849143421",
+    "title": "G. F. Unger Western-Bestseller 2810",
+    "author": "G. F. Unger",
+    "genre": "Belletristik und Literatur",
+    "genres": [
+     "geschichte",
+     "spannung"
+    ]
+   },
+   {
+    "rank": 48,
+    "apple_id": "1595725475",
+    "title": "The Love Hypothesis – Die theoretische Unwahrscheinlichkeit von Liebe",
+    "author": "Ali Hazelwood",
+    "genre": "Romantische Komödien",
+    "genres": [
+     "liebe",
+     "humor"
+    ]
+   },
+   {
+    "rank": 49,
+    "apple_id": "6784591777",
+    "title": "Termine mit Gott 2027",
+    "author": "Hansjörg Kopp",
+    "genre": "Religion und Spiritualität"
+   },
+   {
+    "rank": 50,
+    "apple_id": "6744659504",
+    "title": "Wie konnte das geschehen? Deutschland 1933 bis 1945",
+    "author": "Götz Aly",
+    "genre": "Geschichte",
+    "genres": [
+     "geschichte",
+     "gesellschaft"
+    ]
+   },
+   {
+    "rank": 51,
+    "apple_id": "6760581813",
+    "title": "Revenge – Du sollst flehen",
+    "author": "S.T. Abby",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung",
+     "liebe"
+    ]
+   },
+   {
+    "rank": 52,
+    "apple_id": "6480211811",
+    "title": "Onyx Storm – Flammengeküsst",
+    "author": "Rebecca Yarros",
+    "genre": "Fantasy",
+    "book": "onyx-storm-flammengekusst"
+   },
+   {
+    "rank": 53,
+    "apple_id": "6825828603",
+    "title": "And Now, Back to You",
+    "author": "B.K. Borison",
+    "genre": "New Adult-Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 54,
+    "apple_id": "6842029479",
+    "title": "Head Over Skates – Für immer vielleicht",
+    "author": "Nadine Wilmschen",
+    "genre": "Zeitgenössische Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 55,
+    "apple_id": "458835974",
+    "title": "Die Therapie",
+    "author": "Sebastian Fitzek",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 56,
+    "apple_id": "597944491",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Science-Fiction",
+    "genres": [
+     "scifi",
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 57,
+    "apple_id": "995770766",
+    "title": "Der Wüstenplanet",
+    "author": "Frank Herbert",
+    "genre": "Science-Fiction",
+    "book": "der-wustenplanet"
+   },
+   {
+    "rank": 58,
+    "apple_id": "6819469914",
+    "title": "Das Au-pair-Mädchen",
+    "author": "Sidonie Bonnec",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung",
+     "familie"
+    ]
+   },
+   {
+    "rank": 59,
+    "apple_id": "6742422659",
+    "title": "Dungeon Crawler Carl",
+    "author": "Matt Dinniman",
+    "genre": "Fantasy",
+    "book": "dungeon-crawler-carl"
+   },
+   {
+    "rank": 60,
+    "apple_id": "6844413591",
+    "title": "Falling for the Bosshole: Eine Billionaire Boss Romance",
+    "author": "Alice Fox",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe",
+     "spannung"
+    ]
+   },
+   {
+    "rank": 61,
+    "apple_id": "6796088181",
+    "title": "Haunting Adeline",
+    "author": "H. D. Carlton",
+    "genre": "Belletristik und Literatur",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 62,
+    "apple_id": "6818678893",
+    "title": "Schweigendes Sylt",
+    "author": "Thomas Herzberg",
+    "genre": "Polizeiromane",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 63,
+    "apple_id": "394749212",
+    "title": "Die Säulen der Erde",
+    "author": "Ken Follett",
+    "genre": "Historische Romane",
+    "genres": [
+     "geschichte"
+    ]
+   },
+   {
+    "rank": 64,
+    "apple_id": "6752570622",
+    "title": "In the Likely Event – Bis wir uns wiedersehen",
+    "author": "Rebecca Yarros",
+    "genre": "Liebesromane",
+    "book": "in-the-likely-event-bis-wir-uns-wiederse"
+   },
+   {
+    "rank": 65,
+    "apple_id": "6760581976",
+    "title": "Blood – Du sollst bereuen",
+    "author": "S.T. Abby",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung",
+     "liebe"
+    ]
+   },
+   {
+    "rank": 66,
+    "apple_id": "6448655127",
+    "title": "Binding 13",
+    "author": "Chloe Walsh",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe"
+    ],
+    "min_age": 12,
+    "young": true
+   },
+   {
+    "rank": 67,
+    "apple_id": "6797562621",
+    "title": "Fleischpflanzerl-Misere",
+    "author": "Rita Falk",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 68,
+    "apple_id": "6844413795",
+    "title": "Boss After Dark: Eine Billionaire Boss Romance",
+    "author": "Alice Fox",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe",
+     "spannung"
+    ]
+   },
+   {
+    "rank": 69,
+    "apple_id": "6787916868",
+    "title": "Kill Shot",
+    "author": "Jo Nesbø",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 70,
+    "apple_id": "6762261564",
+    "title": "Orlandos Vermächtnis",
+    "author": "Harry Whittaker",
+    "genre": "Belletristik und Literatur"
+   },
+   {
+    "rank": 71,
+    "apple_id": "6763209274",
+    "title": "Mit der Bibel durch das Jahr 2027",
+    "author": "Nikolaus Schneider, Franz-Josef Bode, Jochen Cornelius-Bundschuh, Emmanuel Sfiatkos, Rosemarie Wenner, Heiner Wilmer & Annette Kurschus",
+    "genre": "Christentum"
+   },
+   {
+    "rank": 72,
+    "apple_id": "6476953220",
+    "title": "Eiskaltes Sylt",
+    "author": "Thomas Herzberg",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 73,
+    "apple_id": "6762195916",
+    "title": "The Hunger of Empires",
+    "author": "R.S. Moule",
+    "genre": "Fantasy",
+    "genres": [
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 74,
+    "apple_id": "6844413670",
+    "title": "Tempting the Bosshole: Eine Billionaire Boss Romance",
+    "author": "Alice Fox",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe",
+     "spannung"
+    ]
+   },
+   {
+    "rank": 75,
+    "apple_id": "6760581892",
+    "title": "Rage – Du sollst brennen",
+    "author": "S.T. Abby",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung",
+     "liebe"
+    ]
+   },
+   {
+    "rank": 76,
+    "apple_id": "6754540510",
+    "title": "Sturmland",
+    "author": "Miriam Georg",
+    "genre": "Belletristik und Literatur",
+    "genres": [
+     "familie"
+    ]
+   },
+   {
+    "rank": 77,
+    "apple_id": "540851666",
+    "title": "Schnelles Denken, langsames Denken",
+    "author": "Daniel Kahneman",
+    "genre": "Psychologie",
+    "book": "schnelles-denken-langsames-denken"
+   },
+   {
+    "rank": 78,
+    "apple_id": "6753718276",
+    "title": "Game on",
+    "author": "Navessa Allen",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe",
+     "humor"
+    ]
+   },
+   {
+    "rank": 79,
+    "apple_id": "6757167982",
+    "title": "Perry Rhodan Neo 399: Das GESETZ",
+    "author": "Rüdiger Schäfer",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "scifi",
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 80,
+    "apple_id": "6443733989",
+    "title": "Fünf Winter",
+    "author": "James Kestrel",
+    "genre": "Hard-boiled-Krimis",
+    "book": "funf-winter"
+   },
+   {
+    "rank": 81,
+    "apple_id": "6744204610",
+    "title": "Die Tiefe: Verblendet",
+    "author": "Karen Sander",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 82,
+    "apple_id": "6754610548",
+    "title": "Schattenmädchen",
+    "author": "Frida Skybäck",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 83,
+    "apple_id": "6494990025",
+    "title": "Alles, was ich geben kann – The Last Letter",
+    "author": "Rebecca Yarros",
+    "genre": "Literarische Belletristik",
+    "genres": [
+     "liebe"
+    ]
+   },
+   {
+    "rank": 84,
+    "apple_id": "6476922518",
+    "title": "Stürmisches Sylt",
+    "author": "Thomas Herzberg",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 85,
+    "apple_id": "1587283439",
+    "title": "Das Reich der Vampire",
+    "author": "Jay Kristoff",
+    "genre": "Epische Fantasy",
+    "book": "das-reich-der-vampire"
+   },
+   {
+    "rank": 86,
+    "apple_id": "1459849104",
+    "title": "Dirty Rich – Verbotenes Verlangen",
+    "author": "Lisa Renee Jones",
+    "genre": "Zeitgenössische Liebesromane",
+    "genres": [
+     "liebe",
+     "spannung"
+    ]
+   },
+   {
+    "rank": 87,
+    "apple_id": "6761612139",
+    "title": "The Tradwife's Secret",
+    "author": "Liane Child",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 88,
+    "apple_id": "6476139975",
+    "title": "SAPIENS - Eine kurze Geschichte der Menschheit",
+    "author": "Yuval Noah Harari",
+    "genre": "Weltgeschichte",
+    "genres": [
+     "geschichte"
+    ]
+   },
+   {
+    "rank": 89,
+    "apple_id": "6756897308",
+    "title": "Perry Rhodan 3410: Gefängnis der Kosmokraten",
+    "author": "Christian Montillon",
+    "genre": "Science-Fiction und Fantasy",
+    "genres": [
+     "scifi"
+    ]
+   },
+   {
+    "rank": 90,
+    "apple_id": "6448654046",
+    "title": "Keeping 13",
+    "author": "Chloe Walsh",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe"
+    ],
+    "min_age": 12,
+    "young": true
+   },
+   {
+    "rank": 91,
+    "apple_id": "6761612794",
+    "title": "Puppenherz",
+    "author": "Max Bentow",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 92,
+    "apple_id": "6483938203",
+    "title": "Eisiges Glas",
+    "author": "Anders de la Motte",
+    "genre": "Weibliche Spürnasen",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 93,
+    "apple_id": "6737689066",
+    "title": "Die Sommergäste",
+    "author": "Tess Gerritsen",
+    "genre": "Krimis und Thriller",
+    "genres": [
+     "spannung"
+    ]
+   },
+   {
+    "rank": 94,
+    "apple_id": "6754519503",
+    "title": "Fury Bound",
+    "author": "Sable Sorensen",
+    "genre": "Liebesromane",
+    "genres": [
+     "liebe",
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 95,
+    "apple_id": "6749226879",
+    "title": "Wenn die Kraniche nach Süden ziehen",
+    "author": "Lisa Ridzén",
+    "genre": "Belletristik und Literatur"
+   },
+   {
+    "rank": 96,
+    "apple_id": "374944803",
+    "title": "Die Tore der Welt",
+    "author": "Ken Follett",
+    "genre": "Historische Romane",
+    "book": "die-tore-der-welt"
+   },
+   {
+    "rank": 97,
+    "apple_id": "6443907833",
+    "title": "Als Großmutter im Regen tanzte",
+    "author": "Trude Teige",
+    "genre": "Belletristik und Literatur",
+    "genres": [
+     "familie"
+    ]
+   },
+   {
+    "rank": 98,
+    "apple_id": "1552908875",
+    "title": "A Court of Silver Flames",
+    "author": "Sarah J. Maas",
+    "genre": "Belletristik für Jugendliche",
+    "book": "a-court-of-silver-flames"
+   },
+   {
+    "rank": 99,
+    "apple_id": "6759470002",
+    "title": "The Dungeon Anarchist's Cookbook",
+    "author": "Matt Dinniman",
+    "genre": "Fantasy",
+    "genres": [
+     "fantasy"
+    ]
+   },
+   {
+    "rank": 100,
+    "apple_id": "6761735939",
+    "title": "How to Burn Your Heart",
+    "author": "Lisa Gerland",
+    "genre": "New Adult-Liebesromane",
+    "genres": [
+     "liebe"
+    ]
+   }
+  ]
+ }
+}
